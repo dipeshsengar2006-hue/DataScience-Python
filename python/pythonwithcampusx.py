@@ -354,6 +354,22 @@
 #         break
 #     print(i)
 
+
+
+''''''
+### printing prime numbers
+# lower = int(input("Enter lower range: "))
+# upper = int(input("Enter lower range: "))
+# for i in range(lower, upper + 1):
+#     for j in range(2, i):
+#         if i%j == 0 :
+#             break
+#     else:
+#         print(i)
+
+
+
+
 '''continue'''
 # for i in range(1, 10):
 #     if i == 5:
@@ -367,19 +383,158 @@
 
 """"""""""""""""""""""""""""""""""""""""""""""""""" Build in function """
 '''1. print'''
-print("Hello")
+# print("Hello")
 
 '''2. input '''
-input("Enter your nuame: ")
+# input("Enter your nuame: ")
 
 '''3. type '''
-a = True 
-type(a)
+# a = True 
+# type(a)
 
 '''int,,etc'''
-int(4.5)#4
+# int(4.5)#4
 #float
 #decimal
 
+""""""""""""""""""""""""""""""""""""""""""" string """
+'''
+Strings are sequence of Characters
 
+In Python specifically, strings are a sequence of Unicode Characters
+
+- Creating Strings
+- Accessing Strings
+- Adding Chars to Strings
+- Editing Strings
+- Deleting Strings
+- Operations on Strings
+- String Functions 
+
+'''
+# ## Creating Stings
+# s = 'hello'
+# s = "hello"
+# # multiline strings
+# s = '''hello'''
+# s = """hello"""
+# s = str('hello')
+# print(s)
+
+# # Negative Indexing
+# s = 'hello world'
+# print(s[-3]) #r
+
+
+# # Slicing
+# s = 'hello world'
+# print(s[6:0:-2]) #wol cause space bhi index cover karta hai 
+# print(s[::-1]) #dlrow olleh
+
+
+# s = 'hello world'
+# print(s[-1:-6:-1]) #dlrow
+
+# print(s[::-1]) #dleow olleh
+
+# s = 'hello world'   ## jab bhi reverse karte hai toh phela number bada aata hai for ex: [-1 > -6]
+# print(s[-1:-6:-1]) #dlrow
+
+'''Editing and Deleting in Strings'''
+# s = 'hello world'
+# s[0] = 'H'
+#------------>> TypeError 
+##### Python strings are immutable = toh wo change nhi hogi 
+
+
+# s = 'hello world'
+# del s
+# print(s) #NameError: name 's' is not defined coz s delte ho gaya print hone se phele hi 
+
+
+# s = 'hello world'
+# del s[-1:-5:2]
+# print(s) #TypeError: 'str' object does not support item deletion
+########## coz changes are not allowed 
+
+'''
+Operations on Strings
+Arithmetic Operations
+Relational Operations
+Logical Operations
+Loops on Strings
+Membership Operations
+
+'''
+# print('delhi' + ' ' + 'mumbai') ## delhi mumbai
+# print('delhi'*5) #delhidelhidelhidelhidelhi
+
+# print("*"*50) #**************************************************
+
+# s= 'delhi' != 'delhi'
+# print(s)
+
+
+# d = 'mumbai' > 'pune'
+# print(d) #false
+# # lexiographically
+
+
+# d = 'Pune' > 'pune'
+# print(d) #false
+
+# c = 'hello' and 'world'
+# print(c)
+
+# c =    not 'hello'
+# print(c)  # False 
+
+
+# for i in 'hello':
+#   print(i)
+# h
+# e
+# l
+# l
+# o
+
+
+# for i in 'delhi':
+# print('pune')
+#pune
+#pune
+#pune
+#pune
+#pune
+
+# f = 'D' in 'delhi'
+# print(f) # false 
+
+'''
+Common Functions
+len
+max
+min
+sorted
+'''
+# p = len('Hello world')
+# print(p)  # 11
+
+# p = max('hello world')
+# print(p)
+
+
+# p = min('hello world')
+# print(p)
+
+# p = sorted('hello world')
+# print(p)
+
+# w = sorted('hello world',reverse=True)
+# print(w)
+
+'''
+Capitalize/Title/Upper/Lower/Swapcase
+
+'''
 
