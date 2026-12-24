@@ -316,7 +316,7 @@
 #     count += 1
 # print("Sahi jawab")
 
-"""""""""""""""""""""""""""""""""""""""""""""""""""""' For loop """
+"""""""""""""""""""""""""""""""""""""""""""""""""""""'''''''''''''''''''''''''''''''''''''''''''''' For loop """
 ##### range function 
 # range(1 , 11) # range(1, 11)
 
@@ -333,7 +333,7 @@
 # for i in {1, 2, 3, 4, 5}:
 #     print(i)
 
-""""""""""""""""""""""""""""""""""""""""""""""""""""" Nested loop """
+"""""""""""""""""""""""""""""""""""""""""""""""""""""''''''''''''''''''''''''''''''''''''''''''' Nested loop """
 '''
 *
 **
@@ -348,7 +348,7 @@
 #         print("*", end=" ")
 #     print()
 
-""""""""""""""""""""""""""""""""""""""""""""""""""" break, continue, pass """
+"""""""""""""""""""""""""""""""""""""""""""""""""""'''''''''''''''''''''''''''''''''''' break, continue, pass """
 '''break'''
 # for i in range(1, 10):
 #     if i == 5:
@@ -382,7 +382,7 @@
 # for i in range(1, 10):
 #     pass
 
-""""""""""""""""""""""""""""""""""""""""""""""""""" Build in function """
+"""""""""""""""""""""""""""""""""""""""""""""""""""'''''''''''''''''''''''''''''''''' Build in function """
 '''1. print'''
 # print("Hello")
 
@@ -398,7 +398,7 @@
 #float
 #decimal
 
-""""""""""""""""""""""""""""""""""""""""""" string """
+"""""""""""""""""""""""""""""""""""""""""""''''''''''''''''''''''''''''''''''''''''''''''''''''' string """
 '''
 Strings are sequence of Characters
 
@@ -413,7 +413,7 @@ In Python specifically, strings are a sequence of Unicode Characters
 - String Functions 
 
 '''
-## Creating Stings
+""" Creating Stings"""
 # s = 'hello' 
 # s = "hello"
 # # multiline strings
@@ -742,7 +742,7 @@ Q. Write a python program to convert a string to title case without using the ti
 
 
 
-'''''''''''''''''''''''''''''''''''''   LIST '''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''   LIST '''
 """
 ## Array Vs Lists
 
@@ -1038,7 +1038,7 @@ Transforms iterative statement into a formula.
 # print(number)
 ##[1, 2, 3, 4, 5]
 
-""" list comprehension"""
+"""'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''' list comprehension"""
 # number = [i for i in range(1, 6)]
 # print(number)
 ##[1, 2, 3, 4, 5]
@@ -1101,7 +1101,7 @@ starting x  = us number ko new list mai add karo
 
 # print(result) #[2, 4, 6, 8, 10]
 
-"""List comprehension"""
+"""'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''List comprehension"""
 # result = [x * 2 for x in range(1, 6)]
 # print(result) #[2, 4, 6, 8, 10]
 
