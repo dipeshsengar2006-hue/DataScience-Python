@@ -49,6 +49,11 @@
 
 # print(count)
 
-L = ["Milk", "Bread", "Eggs"]
-for i in range(len(L)):
-    print(i, L[i])
+# L = ["Milk", "Bread", "Eggs"]
+# for i in range(len(L)):
+#     print(i, L[i])
+
+
+
+
+""""""
